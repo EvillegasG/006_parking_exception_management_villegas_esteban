@@ -1,0 +1,2 @@
+La parte que más me costó fue decidir cómo validar el formato de la placa y que siga la lógica entre el controlador, servicio y el repositorio.
+  Tambien me costó crear la lógica del GlobalExceptionHandler para que funcione con las demas excepciones.
